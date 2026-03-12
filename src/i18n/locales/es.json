@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "features": "Características",
+    "pricing": "Planes",
+    "testimonials": "Testimonios",
+    "cta": "Comenzar"
+  },
+  "hero": {
+    "title": "El Ecosistema Digital del ",
+    "highlight": "Abastecimiento Gastronómico",
+    "description": "Conecta tu restaurante con proveedores confiables, optimiza tus compras y gestiona toda la operación de tu negocio gastronómico desde una sola plataforma."
+  },
+  "showcase": {
+    "title": "¿Por qué Foodvia?",
+    "description": "Simplificamos la cadena de suministro gastronómica para que te enfoques en lo que mejor haces — crear comida increíble.",
+    "feature1": {
+      "title": "Marketplace B2B",
+      "description": "Encuentra y compara proveedores de alimentos, bebidas, packaging y equipamiento — todo en un solo lugar."
+    },
+    "feature2": {
+      "title": "Decisiones con Datos",
+      "description": "Controla inventario, analiza patrones de consumo y monitorea costos con reportes y analíticas en tiempo real."
+    },
+    "feature3": {
+      "title": "Plataforma Integral",
+      "description": "Desde el abastecimiento hasta la producción, gestiona toda tu operación gastronómica con herramientas integradas."
+    }
+  },
+  "features": {
+    "title": "Todo lo que tu Negocio Gastronómico Necesita",
+    "description": "Un conjunto completo de herramientas diseñadas específicamente para la industria gastronómica.",
+    "items": {
+      "uiux": {
+        "title": "Marketplace de Proveedores",
+        "description": "Explora, compara y ordena de proveedores verificados de alimentos, bebidas y equipamiento en un marketplace B2B curado."
+      },
+      "webdev": {
+        "title": "Consultoría Gastronómica",
+        "description": "Asesores expertos te ayudan a optimizar costos, diseñar menús rentables y mejorar tus procesos operativos."
+      },
+      "custom": {
+        "title": "Analítica y Reportes",
+        "description": "Obtén insights con seguimiento de inventario, monitoreo de mermas, análisis de consumo y métricas de rentabilidad."
+      },
+      "seo": {
+        "title": "Centros de Producción",
+        "description": "Aprovecha cocinas centralizadas para preparaciones base, reduciendo costos y estandarizando calidad entre locales."
+      },
+      "support": {
+        "title": "Gestión de Inventario",
+        "description": "Mantén control total de tu stock con seguimiento automatizado, alertas de merma y sugerencias de reposición."
+      },
+      "consulting": {
+        "title": "Optimización de Costos",
+        "description": "Identifica oportunidades de ahorro, negocia mejores acuerdos con proveedores y maximiza tus márgenes de ganancia."
+      }
+    }
+  },
+  "process": {
+    "title": "Cómo Funciona",
+    "description": "Conecta y optimiza tu negocio en cuatro simples pasos.",
+    "steps": {
+      "discovery": {
+        "title": "Regístrate y Crea tu Perfil",
+        "description": "Crea el perfil de tu negocio, define tus necesidades y cuéntanos sobre tu operación gastronómica."
+      },
+      "design": {
+        "title": "Conecta con Proveedores",
+        "description": "Explora nuestro marketplace curado, compara ofertas y establece relaciones con los mejores proveedores."
+      },
+      "development": {
+        "title": "Gestiona y Optimiza",
+        "description": "Usa nuestras herramientas para controlar inventario, analizar costos y agilizar tus flujos de compra."
+      },
+      "launch": {
+        "title": "Haz Crecer tu Negocio",
+        "description": "Escala con confianza usando insights basados en datos, soporte de consultoría y una cadena de suministro optimizada."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Planes para Cada Cocina",
+    "description": "Desde food trucks hasta cadenas de restaurantes — elige el plan que se adapte a tu operación.",
+    "plans": {
+      "starter": {
+        "title": "Starter",
+        "price": "$49",
+        "billingPeriod": "/mes",
+        "billingCycle": "Facturación mensual",
+        "description": "Perfecto para pequeños restaurantes y emprendedores gastronómicos que están comenzando.",
+        "features": [
+          "Hasta 10 proveedores",
+          "Dashboard básico de analítica",
+          "Control de inventario",
+          "Soporte por email",
+          "1 cuenta de usuario",
+          "Reportes mensuales"
+        ],
+        "button": "Prueba Gratis"
+      },
+      "business": {
+        "title": "Profesional",
+        "price": "$149",
+        "billingPeriod": "/mes",
+        "billingCycle": "Facturación mensual",
+        "description": "Para restaurantes en crecimiento que necesitan herramientas avanzadas de gestión.",
+        "features": [
+          "Proveedores ilimitados",
+          "Analítica avanzada con IA",
+          "Gestión completa de inventario",
+          "Soporte prioritario 24/7",
+          "Hasta 10 usuarios",
+          "Reportes personalizados"
+        ],
+        "button": "Comenzar"
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "price": "Personalizado",
+        "billingPeriod": "",
+        "billingCycle": "Contáctanos para cotizar",
+        "description": "Para cadenas y grupos gastronómicos con múltiples locales y necesidades complejas.",
+        "features": [
+          "Gestión multi-local",
+          "Acceso a centro de producción",
+          "Consultor dedicado",
+          "Integraciones API",
+          "Usuarios ilimitados",
+          "Opciones white-label"
+        ],
+        "button": "Contactar Ventas"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Negocios Gastronómicos Confían en Nosotros",
+    "description": "Descubre cómo restaurantes y emprendedores gastronómicos están transformando sus operaciones con Foodvia.",
+    "items": {
+      "testimonial1": {
+        "quote": "Foodvia transformó cómo conseguimos ingredientes. Redujimos costos un 23% en los primeros tres meses mientras descubríamos proveedores increíbles.",
+        "role": "Chef Principal, La Mesa Verde"
+      },
+      "testimonial2": {
+        "quote": "Solo el dashboard de analítica se paga solo. Por fin entendemos nuestros costos reales y podemos tomar decisiones de menú basadas en datos.",
+        "role": "Propietario, Café del Puerto"
+      },
+      "testimonial3": {
+        "quote": "Como dark kitchen, la logística lo es todo. Foodvia optimizó nuestra cadena de suministro y nos dio la visibilidad que necesitábamos.",
+        "role": "Gerente de Operaciones, CloudBite"
+      }
+    }
+  },
+  "cta": {
+    "title": "¿Listo para Transformar tu Negocio Gastronómico?",
+    "description": "Únete a cientos de restaurantes y negocios gastronómicos que ya optimizan sus operaciones con Foodvia.",
+    "primaryButton": "Prueba Gratis",
+    "secondaryButton": "Saber Más"
+  },
+  "footer": {
+    "copyright": "Foodvia. Todos los derechos reservados",
+    "newsletter": {
+      "label": "Recibe los últimos tips de gestión gastronómica, ofertas de proveedores y novedades de la plataforma.",
+      "placeholder": "tu@email.com",
+      "button": "Suscribirse",
+      "success": "¡Bienvenido a bordo! Revisa tu bandeja de entrada.",
+      "error": "Por favor ingresa un email válido."
+    },
+    "columns": {
+      "services": {
+        "title": "Plataforma",
+        "uiux": "Marketplace de Proveedores",
+        "webdev": "Consultoría",
+        "custom": "Analítica",
+        "consulting": "Centros de Producción"
+      },
+      "company": {
+        "title": "Empresa",
+        "about": "Sobre Nosotros",
+        "projects": "Casos de Éxito",
+        "team": "Equipo",
+        "blog": "Blog"
+      },
+      "resources": {
+        "title": "Recursos",
+        "docs": "Documentación",
+        "support": "Centro de Ayuda",
+        "faq": "Preguntas Frecuentes",
+        "contact": "Contacto"
+      }
+    }
+  }
+}

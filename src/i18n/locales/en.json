@@ -1,0 +1,192 @@
+{
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "testimonials": "Testimonials",
+    "cta": "Get Started"
+  },
+  "hero": {
+    "title": "The Digital Ecosystem for ",
+    "highlight": "Gastro Supply",
+    "description": "Connect your restaurant with trusted suppliers, optimize purchasing, and manage your entire food business operation from one powerful platform."
+  },
+  "showcase": {
+    "title": "Why Foodvia?",
+    "description": "We simplify the gastronomic supply chain so you can focus on what matters most — creating amazing food.",
+    "feature1": {
+      "title": "B2B Marketplace",
+      "description": "Find and compare suppliers for food, beverages, packaging, and equipment — all in one place."
+    },
+    "feature2": {
+      "title": "Data-Driven Decisions",
+      "description": "Track inventory, analyze consumption patterns, and monitor costs with real-time analytics and reports."
+    },
+    "feature3": {
+      "title": "End-to-End Platform",
+      "description": "From sourcing to production, manage your entire gastronomic operation with integrated tools."
+    }
+  },
+  "features": {
+    "title": "Everything Your Food Business Needs",
+    "description": "A comprehensive suite of tools designed specifically for the gastronomic industry.",
+    "items": {
+      "uiux": {
+        "title": "Supplier Marketplace",
+        "description": "Browse, compare, and order from verified food, beverage, and equipment suppliers in a curated B2B marketplace."
+      },
+      "webdev": {
+        "title": "Gastro Consulting",
+        "description": "Expert advisors help you optimize costs, design profitable menus, and improve your operational processes."
+      },
+      "custom": {
+        "title": "Analytics & Reports",
+        "description": "Gain insights with inventory tracking, waste monitoring, consumption analysis, and profitability metrics."
+      },
+      "seo": {
+        "title": "Production Centers",
+        "description": "Leverage centralized kitchens for base preparations, reducing costs and standardizing quality across locations."
+      },
+      "support": {
+        "title": "Inventory Management",
+        "description": "Keep full control of your stock with automated tracking, waste alerts, and reorder point suggestions."
+      },
+      "consulting": {
+        "title": "Cost Optimization",
+        "description": "Identify savings opportunities, negotiate better deals with suppliers, and maximize your profit margins."
+      }
+    }
+  },
+  "process": {
+    "title": "How It Works",
+    "description": "Get your business connected and optimized in four simple steps.",
+    "steps": {
+      "discovery": {
+        "title": "Sign Up & Profile",
+        "description": "Create your business profile, define your needs, and tell us about your gastronomic operation."
+      },
+      "design": {
+        "title": "Connect with Suppliers",
+        "description": "Browse our curated marketplace, compare offers, and establish relationships with the best suppliers."
+      },
+      "development": {
+        "title": "Manage & Optimize",
+        "description": "Use our tools to track inventory, analyze costs, and streamline your purchasing workflows."
+      },
+      "launch": {
+        "title": "Grow Your Business",
+        "description": "Scale confidently with data-driven insights, consulting support, and an optimized supply chain."
+      }
+    }
+  },
+  "pricing": {
+    "title": "Plans for Every Kitchen",
+    "description": "From food trucks to restaurant chains — choose the plan that fits your operation.",
+    "plans": {
+      "starter": {
+        "title": "Starter",
+        "price": "$49",
+        "billingPeriod": "/month",
+        "billingCycle": "Billed monthly",
+        "description": "Perfect for small restaurants and food entrepreneurs getting started.",
+        "features": [
+          "Up to 10 suppliers",
+          "Basic analytics dashboard",
+          "Inventory tracking",
+          "Email support",
+          "1 user account",
+          "Monthly reports"
+        ],
+        "button": "Start Free Trial"
+      },
+      "business": {
+        "title": "Professional",
+        "price": "$149",
+        "billingPeriod": "/month",
+        "billingCycle": "Billed monthly",
+        "description": "For growing restaurants that need advanced management tools.",
+        "features": [
+          "Unlimited suppliers",
+          "Advanced analytics & AI",
+          "Full inventory management",
+          "Priority support 24/7",
+          "Up to 10 users",
+          "Custom reports & exports"
+        ],
+        "button": "Get Started"
+      },
+      "enterprise": {
+        "title": "Enterprise",
+        "price": "Custom",
+        "billingPeriod": "",
+        "billingCycle": "Contact us for pricing",
+        "description": "For chains and food groups with multiple locations and complex needs.",
+        "features": [
+          "Multi-location management",
+          "Production center access",
+          "Dedicated consultant",
+          "API integrations",
+          "Unlimited users",
+          "White-label options"
+        ],
+        "button": "Contact Sales"
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Trusted by Food Businesses",
+    "description": "See how restaurants and food entrepreneurs are transforming their operations with Foodvia.",
+    "items": {
+      "testimonial1": {
+        "quote": "Foodvia transformed how we source ingredients. We reduced costs by 23% in the first three months while discovering amazing new suppliers.",
+        "role": "Head Chef, La Mesa Verde"
+      },
+      "testimonial2": {
+        "quote": "The analytics dashboard alone pays for itself. We finally understand our true food costs and can make data-driven menu decisions.",
+        "role": "Owner, Café del Puerto"
+      },
+      "testimonial3": {
+        "quote": "As a dark kitchen, logistics is everything. Foodvia streamlined our supply chain and gave us the visibility we desperately needed.",
+        "role": "Operations Manager, CloudBite"
+      }
+    }
+  },
+  "cta": {
+    "title": "Ready to Transform Your Food Business?",
+    "description": "Join hundreds of restaurants and food businesses already optimizing their operations with Foodvia.",
+    "primaryButton": "Start Free Trial",
+    "secondaryButton": "Learn More"
+  },
+  "footer": {
+    "copyright": "Foodvia. All rights reserved",
+    "newsletter": {
+      "label": "Get the latest tips on gastronomic management, supplier deals, and platform updates.",
+      "placeholder": "your@email.com",
+      "button": "Subscribe",
+      "success": "Welcome aboard! Check your inbox.",
+      "error": "Please enter a valid email address."
+    },
+    "columns": {
+      "services": {
+        "title": "Platform",
+        "uiux": "Supplier Marketplace",
+        "webdev": "Consulting",
+        "custom": "Analytics",
+        "consulting": "Production Centers"
+      },
+      "company": {
+        "title": "Company",
+        "about": "About Us",
+        "projects": "Success Stories",
+        "team": "Team",
+        "blog": "Blog"
+      },
+      "resources": {
+        "title": "Resources",
+        "docs": "Documentation",
+        "support": "Help Center",
+        "faq": "FAQ",
+        "contact": "Contact"
+      }
+    }
+  }
+}
